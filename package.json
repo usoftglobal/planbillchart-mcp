@@ -10,8 +10,8 @@
     "./mcp": "./src/mcp.js"
   },
   "bin": {
-    "planbillchart-mcp": "./bin/cli.js",
-    "planbillchart": "./bin/cli.js"
+    "planbillchart-mcp": "bin/cli.js",
+    "planbillchart": "bin/cli.js"
   },
   "files": [
     "bin",
@@ -40,7 +40,7 @@
   "homepage": "https://planbillchart.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/usoftglobal/planbillchart-mcp.git"
+    "url": "git+https://github.com/usoftglobal/planbillchart-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/usoftglobal/planbillchart-mcp/issues"
