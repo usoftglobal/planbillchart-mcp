@@ -1,0 +1,2093 @@
+{
+  "schemaVersion": "2026-12-06.1",
+  "updatedAt": "2026-12-16",
+  "source": "https://planbillchart.com",
+  "bigThreeBenchmarks": {
+    "avgPostpaidTaxRatePct": 16.5,
+    "avgMvnoExcludedTaxRatePct": 11.8,
+    "avgCableTvMonthlyUsd": 142,
+    "cableHiddenFeesNote": "Typical US cable TV invoices add $22–$32/mo in Broadcast TV Fees, Regional Sports Fees, and $10–$15/mo per set-top box on top of the headline package rate.",
+    "carriers": [
+      {
+        "id": "att-postpaid",
+        "name": "AT&T Unlimited Extra EL",
+        "network": "AT&T",
+        "lineMonthlyUsd": [
+          75.99,
+          131.98,
+          152.97,
+          163.96,
+          179.95
+        ],
+        "taxesIncluded": false,
+        "highSpeedDataGb": 75,
+        "hotspotGb": 30,
+        "dayPassFirstLineUsd": 12,
+        "dayPassExtraLineUsd": 6,
+        "dayPassBillingCycleCapDays": 10,
+        "mexicoCanadaIncluded": true
+      },
+      {
+        "id": "verizon-postpaid",
+        "name": "Verizon Unlimited Plus",
+        "network": "Verizon",
+        "lineMonthlyUsd": [
+          80,
+          140,
+          165,
+          180,
+          210
+        ],
+        "taxesIncluded": false,
+        "highSpeedDataGb": 999,
+        "hotspotGb": 30,
+        "dayPassFirstLineUsd": 12,
+        "dayPassExtraLineUsd": 12,
+        "dayPassBillingCycleCapDays": 30,
+        "mexicoCanadaIncluded": true
+      },
+      {
+        "id": "t-mobile-postpaid",
+        "name": "T-Mobile Go5G Plus",
+        "network": "T-Mobile",
+        "lineMonthlyUsd": [
+          90,
+          150,
+          150,
+          185,
+          220
+        ],
+        "taxesIncluded": true,
+        "highSpeedDataGb": 999,
+        "hotspotGb": 50,
+        "dayPassFirstLineUsd": 5,
+        "dayPassExtraLineUsd": 5,
+        "dayPassBillingCycleCapDays": 30,
+        "mexicoCanadaIncluded": true
+      }
+    ]
+  },
+  "mvnos": [
+    {
+      "id": "us-mobile",
+      "slug": "us-mobile",
+      "name": "US Mobile",
+      "shortName": "US Mobile",
+      "networks": [
+        "Verizon",
+        "AT&T",
+        "T-Mobile"
+      ],
+      "primaryNetworkLabel": "Verizon (Warp) · AT&T (Dark Star) · T-Mobile (Light Speed)",
+      "tagline": "Multi-network switching with priority QCI 8 data and taxes included.",
+      "taxesIncluded": true,
+      "estimatedTaxPct": 0,
+      "promoCliffRisk": "Low",
+      "promoCliffNote": "Monthly rates stay flat with no teaser spike. Annual prepayment saves $2.50–$11.50/mo per line.",
+      "esimSupported": true,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "Unlimited Premium includes 10GB–20GB native international data in 140+ countries depending on network.",
+      "seniorFriendlyScore": 4,
+      "bestFor": [
+        "Multi-network flexibility",
+        "Priority Verizon data",
+        "Families & light-data users"
+      ],
+      "officialUrl": "https://www.usmobile.com/plans",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "usm-light",
+          "name": "Light Plan (2GB)",
+          "dataGb": 2,
+          "isUnlimited": false,
+          "priorityData": true,
+          "hotspotGb": 2,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            10,
+            20,
+            30,
+            40,
+            50
+          ],
+          "annualMonthlyPerLineUsd": 8,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 10
+        },
+        {
+          "id": "usm-by-the-gig-10",
+          "name": "By The Gig (10GB Shared)",
+          "dataGb": 10,
+          "isUnlimited": false,
+          "priorityData": true,
+          "hotspotGb": 10,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            20,
+            28,
+            36,
+            44,
+            52
+          ],
+          "annualMonthlyPerLineUsd": 20,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 20
+        },
+        {
+          "id": "usm-unlimited-starter",
+          "name": "Unlimited Starter",
+          "dataGb": 35,
+          "isUnlimited": true,
+          "priorityData": true,
+          "hotspotGb": 10,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            25,
+            50,
+            75,
+            100,
+            125
+          ],
+          "annualMonthlyPerLineUsd": 22.5,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 25
+        },
+        {
+          "id": "usm-unlimited-premium",
+          "name": "Unlimited Premium",
+          "dataGb": 100,
+          "isUnlimited": true,
+          "priorityData": true,
+          "hotspotGb": 50,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            44,
+            88,
+            132,
+            176,
+            220
+          ],
+          "annualMonthlyPerLineUsd": 32.5,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 44
+        }
+      ],
+      "pros": [
+        "Choose Verizon (Warp), AT&T (Dark Star), or T-Mobile (Light Speed) and teleport between networks",
+        "Taxes and regulatory fees included on all Unlimited and By The Gig plans",
+        "Priority 5G data on Warp (5G devices) without paying postpaid rates"
+      ],
+      "cons": [
+        "Best Unlimited Premium rate ($32.50/mo) requires paying $390 upfront annually",
+        "No physical retail stores for in-person troubleshooting",
+        "Network Teleport add-on costs $2 per switch on Starter"
+      ]
+    },
+    {
+      "id": "mint-mobile",
+      "slug": "mint-mobile",
+      "name": "Mint Mobile",
+      "shortName": "Mint Mobile",
+      "networks": [
+        "T-Mobile"
+      ],
+      "primaryNetworkLabel": "T-Mobile 5G / 4G LTE",
+      "tagline": "Bulk prepaid 3-, 6-, and 12-month plans on T-Mobile 5G with low annual rates.",
+      "taxesIncluded": false,
+      "estimatedTaxPct": 12,
+      "promoCliffRisk": "High",
+      "promoCliffNote": "Headline $15/mo intro applies only to your first 3 months. To keep the lowest rate after month 3, you must prepay a full 12 months upfront (or join Mint Family 2+ lines to pay quarterly at the 12-month rate).",
+      "esimSupported": true,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "Minternational Pass add-on starts at $5/1-day (1GB), $10/3-day (3GB), or $20/10-day (10GB); free Mexico & Canada roaming.",
+      "seniorFriendlyScore": 4,
+      "bestFor": [
+        "12-month bulk savers",
+        "Low-to-medium data users",
+        "Seniors (55+ plan support)"
+      ],
+      "officialUrl": "https://www.mintmobile.com/plans/",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "mint-5gb",
+          "name": "5GB Plan (12-Mo Renewal)",
+          "dataGb": 5,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 5,
+          "billingCycle": "12-Month Prepay",
+          "lineMonthlyUsd": [
+            15,
+            30,
+            45,
+            60,
+            75
+          ],
+          "annualMonthlyPerLineUsd": 15,
+          "introMonths": 3,
+          "introMonthlyPerLineUsd": 15
+        },
+        {
+          "id": "mint-15gb",
+          "name": "15GB Plan (12-Mo Renewal)",
+          "dataGb": 15,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 15,
+          "billingCycle": "12-Month Prepay",
+          "lineMonthlyUsd": [
+            20,
+            40,
+            60,
+            80,
+            100
+          ],
+          "annualMonthlyPerLineUsd": 20,
+          "introMonths": 3,
+          "introMonthlyPerLineUsd": 15
+        },
+        {
+          "id": "mint-20gb",
+          "name": "20GB Plan (12-Mo Renewal)",
+          "dataGb": 20,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 20,
+          "billingCycle": "12-Month Prepay",
+          "lineMonthlyUsd": [
+            25,
+            50,
+            75,
+            100,
+            125
+          ],
+          "annualMonthlyPerLineUsd": 25,
+          "introMonths": 3,
+          "introMonthlyPerLineUsd": 15
+        },
+        {
+          "id": "mint-unlimited",
+          "name": "Unlimited (12-Mo Renewal)",
+          "dataGb": 40,
+          "isUnlimited": true,
+          "priorityData": false,
+          "hotspotGb": 10,
+          "billingCycle": "12-Month Prepay",
+          "lineMonthlyUsd": [
+            30,
+            60,
+            90,
+            120,
+            150
+          ],
+          "annualMonthlyPerLineUsd": 30,
+          "introMonths": 3,
+          "introMonthlyPerLineUsd": 15
+        }
+      ],
+      "pros": [
+        "Strong 12-month value on T-Mobile 5G starting at $15/mo for 5GB or $30/mo Unlimited",
+        "Mint Family (2–5 lines) lets households pay every 3 months while locking in 12-month pricing",
+        "Free calling to Mexico, Canada, and the UK plus free eSIM activation"
+      ],
+      "cons": [
+        "Taxes plus Mint's Recovery Fee add roughly 11%–13% at checkout",
+        "Month 4 renewal jumps sharply unless you commit to a 12-month bulk payment",
+        "Deprioritized on T-Mobile towers during heavy congestion; hotspot capped at 10GB on Unlimited"
+      ]
+    },
+    {
+      "id": "visible",
+      "slug": "visible",
+      "name": "Visible",
+      "shortName": "Visible",
+      "networks": [
+        "Verizon"
+      ],
+      "primaryNetworkLabel": "Verizon 5G / 5G Ultra Wideband",
+      "tagline": "Verizon-owned all-in monthly plans with taxes included and unlimited hotspot.",
+      "taxesIncluded": true,
+      "estimatedTaxPct": 0,
+      "promoCliffRisk": "Low",
+      "promoCliffNote": "Flat monthly rate with taxes and fees already baked in. Annual plans drop Visible Base to $22.92/mo ($275/yr) and Visible+ to $32.92/mo ($395/yr).",
+      "esimSupported": true,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "Visible+ includes Mexico & Canada (2GB/day high-speed) plus 1 Global Pass day/month ($10/day extra).",
+      "seniorFriendlyScore": 3,
+      "bestFor": [
+        "Single-line unlimited users",
+        "Unlimited mobile hotspot",
+        "Zero-fee Verizon billing"
+      ],
+      "officialUrl": "https://www.visible.com/plans",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "visible-base",
+          "name": "Visible Base",
+          "dataGb": 50,
+          "isUnlimited": true,
+          "priorityData": false,
+          "hotspotGb": 999,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            25,
+            50,
+            75,
+            100,
+            125
+          ],
+          "annualMonthlyPerLineUsd": 22.92,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 25
+        },
+        {
+          "id": "visible-plus",
+          "name": "Visible+",
+          "dataGb": 50,
+          "isUnlimited": true,
+          "priorityData": true,
+          "hotspotGb": 999,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            45,
+            90,
+            135,
+            180,
+            225
+          ],
+          "annualMonthlyPerLineUsd": 32.92,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 45
+        }
+      ],
+      "pros": [
+        "$25/mo flat tax-included unlimited data on Verizon with unlimited 5Mbps hotspot (10Mbps on Visible+)",
+        "Visible+ unlocks 50GB priority Verizon data, unlimited 5G Ultra Wideband, and free Apple Watch service",
+        "No multi-line bundle required to get the lowest single-line rate"
+      ],
+      "cons": [
+        "One account per email — no unified family billing dashboard or multi-line discount",
+        "Chat-only customer support (no inbound phone support)",
+        "Visible Base video streaming is throttled to 480p SD"
+      ]
+    },
+    {
+      "id": "tello",
+      "slug": "tello",
+      "name": "Tello Mobile",
+      "shortName": "Tello",
+      "networks": [
+        "T-Mobile"
+      ],
+      "primaryNetworkLabel": "T-Mobile 5G / 4G LTE",
+      "tagline": "Ultra-flexible month-to-month custom plans from $10/mo with zero contracts.",
+      "taxesIncluded": false,
+      "estimatedTaxPct": 10.5,
+      "promoCliffRisk": "Low",
+      "promoCliffNote": "No annual lock-in and no renewal cliff. Unused data rolls over if you manually renew 1 day early.",
+      "esimSupported": true,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "Pay-as-you-go international roaming credit ($0.01–$0.05/MB depending on country) plus free international calling to 60+ countries.",
+      "seniorFriendlyScore": 5,
+      "bestFor": [
+        "Light data & low budgets",
+        "Seniors & kids phones",
+        "Month-to-month flexibility"
+      ],
+      "officialUrl": "https://tello.com/buy/custom_plans",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "tello-2gb",
+          "name": "2GB + Unlimited Talk/Text",
+          "dataGb": 2,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 2,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            10,
+            20,
+            30,
+            40,
+            50
+          ],
+          "annualMonthlyPerLineUsd": 10,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 10
+        },
+        {
+          "id": "tello-5gb",
+          "name": "5GB + Unlimited Talk/Text",
+          "dataGb": 5,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 5,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            14,
+            28,
+            42,
+            56,
+            70
+          ],
+          "annualMonthlyPerLineUsd": 14,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 14
+        },
+        {
+          "id": "tello-10gb",
+          "name": "10GB + Unlimited Talk/Text",
+          "dataGb": 10,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 10,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            19,
+            38,
+            57,
+            76,
+            95
+          ],
+          "annualMonthlyPerLineUsd": 19,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 19
+        },
+        {
+          "id": "tello-unlimited",
+          "name": "Unlimited (35GB High-Speed)",
+          "dataGb": 35,
+          "isUnlimited": true,
+          "priorityData": false,
+          "hotspotGb": 5,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            25,
+            50,
+            75,
+            100,
+            125
+          ],
+          "annualMonthlyPerLineUsd": 25,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 25
+        }
+      ],
+      "pros": [
+        "True month-to-month pricing with zero upfront annual commitment",
+        "Free calling to 60+ countries included on every talk plan",
+        "Fast US-based phone and chat support; easy to upgrade or downgrade any month"
+      ],
+      "cons": [
+        "Taxes and local E911 fees are added at checkout (~9%–12%)",
+        "Unlimited plan slows to 2G after 35GB and limits hotspot to 5GB",
+        "No multi-line family billing discounts"
+      ]
+    },
+    {
+      "id": "consumer-cellular",
+      "slug": "consumer-cellular",
+      "name": "Consumer Cellular",
+      "shortName": "Consumer Cellular",
+      "networks": [
+        "AT&T"
+      ],
+      "primaryNetworkLabel": "AT&T 5G / 4G LTE",
+      "tagline": "Top-rated US phone support and AARP discounts on AT&T for adults 50+.",
+      "taxesIncluded": false,
+      "estimatedTaxPct": 14.5,
+      "promoCliffRisk": "Low",
+      "promoCliffNote": "Standard monthly rates with no contract; AARP members receive 5% off monthly service and 2 unlimited lines for $55/mo.",
+      "esimSupported": true,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "Pay-per-use international roaming rates apply; better paired with a travel eSIM abroad.",
+      "seniorFriendlyScore": 5,
+      "bestFor": [
+        "Adults 50+ & AARP members",
+        "100% US-based phone support",
+        "Simple 2-line couples"
+      ],
+      "officialUrl": "https://www.consumercellular.com/shopping/choose/plan",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "cc-1gb",
+          "name": "1GB Talk & Text",
+          "dataGb": 1,
+          "isUnlimited": false,
+          "priorityData": true,
+          "hotspotGb": 1,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            20,
+            35,
+            50,
+            65,
+            80
+          ],
+          "annualMonthlyPerLineUsd": 20,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 20
+        },
+        {
+          "id": "cc-5gb",
+          "name": "5GB Shared Data",
+          "dataGb": 5,
+          "isUnlimited": false,
+          "priorityData": true,
+          "hotspotGb": 5,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            25,
+            40,
+            55,
+            70,
+            85
+          ],
+          "annualMonthlyPerLineUsd": 25,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 25
+        },
+        {
+          "id": "cc-10gb",
+          "name": "10GB Shared Data",
+          "dataGb": 10,
+          "isUnlimited": false,
+          "priorityData": true,
+          "hotspotGb": 10,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            35,
+            50,
+            65,
+            80,
+            95
+          ],
+          "annualMonthlyPerLineUsd": 35,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 35
+        },
+        {
+          "id": "cc-unlimited",
+          "name": "Unlimited (50GB High-Speed)",
+          "dataGb": 50,
+          "isUnlimited": true,
+          "priorityData": true,
+          "hotspotGb": 50,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            50,
+            65,
+            95,
+            125,
+            155
+          ],
+          "annualMonthlyPerLineUsd": 50,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 50
+        }
+      ],
+      "pros": [
+        "100% US-based customer support plus in-person help at Target and Walmart",
+        "AARP 2-line Unlimited promo ($55/mo before taxes) is strong for couples 50+",
+        "Priority AT&T network data with shared data buckets across lines"
+      ],
+      "cons": [
+        "Single-line Unlimited ($50 + ~14.5% taxes/fees = ~$57/mo) costs double Visible or US Mobile",
+        "Taxes and fees are noticeably higher than tax-inclusive MVNOs",
+        "Auto-upgrades your data tier if you exceed a capped plan"
+      ]
+    },
+    {
+      "id": "boost-mobile",
+      "slug": "boost-mobile",
+      "name": "Boost Mobile",
+      "shortName": "Boost Mobile",
+      "networks": [
+        "AT&T",
+        "T-Mobile"
+      ],
+      "primaryNetworkLabel": "Boost 5G Smart Network + AT&T / T-Mobile",
+      "tagline": "$25/mo price-locked unlimited talk, text, and 30GB data with physical stores.",
+      "taxesIncluded": false,
+      "estimatedTaxPct": 12.5,
+      "promoCliffRisk": "Low",
+      "promoCliffNote": "$25/mo Forever rate stays locked while Autopay remains active; promo phone financing requires the $50–$60 tiers.",
+      "esimSupported": true,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "North America Connect add-on ($10/mo) covers Mexico & Canada; Global Talk & Text add-on available.",
+      "seniorFriendlyScore": 3,
+      "bestFor": [
+        "Flat $25 unlimited monthly",
+        "In-store retail support",
+        "Device trade-in upgrades"
+      ],
+      "officialUrl": "https://www.boostmobile.com/plans",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "boost-unlimited-25",
+          "name": "Unlimited ($25 Autopay)",
+          "dataGb": 30,
+          "isUnlimited": true,
+          "priorityData": false,
+          "hotspotGb": 0,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            25,
+            50,
+            75,
+            100,
+            125
+          ],
+          "annualMonthlyPerLineUsd": 25,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 25
+        },
+        {
+          "id": "boost-unlimited-plus",
+          "name": "Unlimited+",
+          "dataGb": 40,
+          "isUnlimited": true,
+          "priorityData": false,
+          "hotspotGb": 12,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            50,
+            100,
+            150,
+            200,
+            250
+          ],
+          "annualMonthlyPerLineUsd": 50,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 50
+        },
+        {
+          "id": "boost-unlimited-premium",
+          "name": "Unlimited Premium",
+          "dataGb": 50,
+          "isUnlimited": true,
+          "priorityData": true,
+          "hotspotGb": 30,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            60,
+            120,
+            180,
+            240,
+            300
+          ],
+          "annualMonthlyPerLineUsd": 60,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 60
+        }
+      ],
+      "pros": [
+        "Straightforward $25/mo monthly unlimited without annual prepayment",
+        "Smart network switching across Boost 5G, AT&T, and T-Mobile on Rainbow SIM devices",
+        "Nationwide retail stores for SIM setup and phone upgrades"
+      ],
+      "cons": [
+        "Mobile hotspot is NOT included on the $25 base plan (costs +$10/mo add-on)",
+        "Taxes and fees are extra (~12.5%)",
+        "No multi-line family savings on the $25 Unlimited plan"
+      ]
+    },
+    {
+      "id": "google-fi",
+      "slug": "google-fi",
+      "name": "Google Fi Wireless",
+      "shortName": "Google Fi",
+      "networks": [
+        "T-Mobile"
+      ],
+      "primaryNetworkLabel": "T-Mobile 5G (Priority QCI 6)",
+      "tagline": "Priority T-Mobile data with unbeatable 4-line family rates and 200+ country roaming.",
+      "taxesIncluded": false,
+      "estimatedTaxPct": 13,
+      "promoCliffRisk": "Low",
+      "promoCliffNote": "Transparent monthly billing with steep 2–4 line family discounts. Taxes and fees add ~13%.",
+      "esimSupported": true,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "Unlimited Plus includes high-speed data roaming in 200+ destinations at $0 extra (calls $0.20/min; Wi-Fi calls free).",
+      "seniorFriendlyScore": 3,
+      "bestFor": [
+        "Frequent international travelers",
+        "3–4 line families",
+        "Priority T-Mobile 5G"
+      ],
+      "officialUrl": "https://fi.google.com/about/plans",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "fi-flexible",
+          "name": "Flexible ($20 + $10/GB)",
+          "dataGb": 3,
+          "isUnlimited": false,
+          "priorityData": true,
+          "hotspotGb": 3,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            50,
+            95,
+            140,
+            185,
+            230
+          ],
+          "annualMonthlyPerLineUsd": 50,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 50
+        },
+        {
+          "id": "fi-simply-unlimited",
+          "name": "Simply Unlimited",
+          "dataGb": 35,
+          "isUnlimited": true,
+          "priorityData": true,
+          "hotspotGb": 5,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            50,
+            80,
+            90,
+            100,
+            125
+          ],
+          "annualMonthlyPerLineUsd": 50,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 50
+        },
+        {
+          "id": "fi-unlimited-plus",
+          "name": "Unlimited Plus (Global Roaming)",
+          "dataGb": 50,
+          "isUnlimited": true,
+          "priorityData": true,
+          "hotspotGb": 50,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            65,
+            110,
+            135,
+            160,
+            200
+          ],
+          "annualMonthlyPerLineUsd": 65,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 65
+        }
+      ],
+      "pros": [
+        "Only MVNO with QCI 6 priority T-Mobile data equal to T-Mobile postpaid flagships",
+        "Simply Unlimited drops to $25/line for 4 lines ($100/mo total + tax)",
+        "Unlimited Plus eliminates AT&T/Verizon $12/day roaming charges in 200+ countries plus free data-only SIMs"
+      ],
+      "cons": [
+        "Expensive for single-line domestic users ($50–$65 + taxes)",
+        "Taxes and regulatory fees add ~$6–$9 per line monthly",
+        "Strictly suspends international data if majority usage occurs outside the US for 90+ days"
+      ]
+    },
+    {
+      "id": "cricket-wireless",
+      "slug": "cricket-wireless",
+      "name": "Cricket Wireless",
+      "shortName": "Cricket",
+      "networks": [
+        "AT&T"
+      ],
+      "primaryNetworkLabel": "AT&T 5G / 4G LTE",
+      "tagline": "AT&T-owned prepaid with tax-included 4-line family bundles ($100/mo for 4 lines).",
+      "taxesIncluded": true,
+      "estimatedTaxPct": 0,
+      "promoCliffRisk": "Low",
+      "promoCliffNote": "Flat tax-inclusive pricing with steep 3–4 line family discounts and zero promotional spikes.",
+      "esimSupported": true,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "Mexico and Canada roaming included on $55+ Unlimited plans; no native roaming outside North America.",
+      "seniorFriendlyScore": 4,
+      "bestFor": [
+        "4-line families on AT&T",
+        "Tax-included billing",
+        "In-store support"
+      ],
+      "officialUrl": "https://www.cricketwireless.com/cell-phone-plans",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "cricket-5gb",
+          "name": "5GB Plan",
+          "dataGb": 5,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 0,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            30,
+            60,
+            90,
+            120,
+            150
+          ],
+          "annualMonthlyPerLineUsd": 30,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 30
+        },
+        {
+          "id": "cricket-core",
+          "name": "Cricket Core Unlimited",
+          "dataGb": 50,
+          "isUnlimited": true,
+          "priorityData": false,
+          "hotspotGb": 0,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            55,
+            80,
+            90,
+            100,
+            125
+          ],
+          "annualMonthlyPerLineUsd": 55,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 55
+        },
+        {
+          "id": "cricket-more",
+          "name": "Cricket More Unlimited",
+          "dataGb": 999,
+          "isUnlimited": true,
+          "priorityData": true,
+          "hotspotGb": 15,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            60,
+            90,
+            110,
+            130,
+            160
+          ],
+          "annualMonthlyPerLineUsd": 60,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 60
+        }
+      ],
+      "pros": [
+        "4 lines of Unlimited on AT&T for $100/mo flat (taxes and fees included = $25/line)",
+        "Cricket More includes truly unlimited priority AT&T data, 15GB hotspot, and Max with Ads",
+        "Over 4,000 retail stores nationwide"
+      ],
+      "cons": [
+        "Single-line pricing ($55–$60) is steep compared to US Mobile or Visible",
+        "Cricket Core omits mobile hotspot entirely",
+        "No international roaming outside Mexico & Canada"
+      ]
+    },
+    {
+      "id": "metro-by-t-mobile",
+      "slug": "metro-by-t-mobile",
+      "name": "Metro by T-Mobile",
+      "shortName": "Metro",
+      "networks": [
+        "T-Mobile"
+      ],
+      "primaryNetworkLabel": "T-Mobile 5G Ultra Capacity",
+      "tagline": "T-Mobile's tax-inclusive prepaid brand with a hidden $25/mo BYOD unlimited plan.",
+      "taxesIncluded": true,
+      "estimatedTaxPct": 0,
+      "promoCliffRisk": "Low",
+      "promoCliffNote": "$25/mo BYOD Unlimited requires autopay and bringing an unlocked phone (month 1 is $30 before autopay kicks in).",
+      "esimSupported": true,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "Mexico & Canada Unlimited add-on $5/mo; international roaming outside North America requires an eSIM.",
+      "seniorFriendlyScore": 3,
+      "bestFor": [
+        "$25 tax-included T-Mobile unlimited",
+        "Retail store support",
+        "Amazon Prime perk"
+      ],
+      "officialUrl": "https://www.metrobyt-mobile.com/cell-phone-plans",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "metro-byod-25",
+          "name": "BYOD Unlimited ($25 Autopay)",
+          "dataGb": 35,
+          "isUnlimited": true,
+          "priorityData": false,
+          "hotspotGb": 0,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            25,
+            50,
+            75,
+            100,
+            125
+          ],
+          "annualMonthlyPerLineUsd": 25,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 25
+        },
+        {
+          "id": "metro-flex-start",
+          "name": "Metro Flex Start",
+          "dataGb": 35,
+          "isUnlimited": true,
+          "priorityData": false,
+          "hotspotGb": 8,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            50,
+            80,
+            110,
+            130,
+            160
+          ],
+          "annualMonthlyPerLineUsd": 50,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 50
+        },
+        {
+          "id": "metro-flex-plus",
+          "name": "Metro Flex Plus (Prime Included)",
+          "dataGb": 35,
+          "isUnlimited": true,
+          "priorityData": false,
+          "hotspotGb": 25,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            60,
+            90,
+            120,
+            140,
+            175
+          ],
+          "annualMonthlyPerLineUsd": 60,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 60
+        }
+      ],
+      "pros": [
+        "$25/mo BYOD Unlimited includes all taxes & fees on T-Mobile 5G Ultra Capacity",
+        "Metro Flex Plus includes Amazon Prime ($14.99/mo value) and 25GB hotspot",
+        "Thousands of physical stores for quick swaps and payments"
+      ],
+      "cons": [
+        "$25 BYOD plan excludes mobile hotspot",
+        "Device-swap policy ties SIM to IMEI (requires quick online/app update when changing phones)",
+        "Data deprioritized after 35GB (and below postpaid during congestion)"
+      ]
+    },
+    {
+      "id": "red-pocket",
+      "slug": "red-pocket",
+      "name": "Red Pocket Mobile",
+      "shortName": "Red Pocket",
+      "networks": [
+        "Verizon",
+        "AT&T",
+        "T-Mobile"
+      ],
+      "primaryNetworkLabel": "AT&T (GSMA) · T-Mobile (GSMT) · Verizon (CDMA)",
+      "tagline": "Multi-network prepaid carrier with aggressive annual plans and $20/line family add-ons.",
+      "taxesIncluded": false,
+      "estimatedTaxPct": 12,
+      "promoCliffRisk": "Medium",
+      "promoCliffNote": "Monthly rates are $5–$15 higher than Red Pocket's annual plans; admin/recovery fees apply at renewal.",
+      "esimSupported": true,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "Free international calling to 80+ countries; Mexico & Canada roaming included on GSMA 10GB+ plans.",
+      "seniorFriendlyScore": 3,
+      "bestFor": [
+        "Annual AT&T/Verizon prepaid deals",
+        "Multi-network choice",
+        "Budget family add-ons"
+      ],
+      "officialUrl": "https://www.redpocket.com/plans",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "rp-5gb",
+          "name": "5GB Plan",
+          "dataGb": 5,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 5,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            20,
+            40,
+            60,
+            80,
+            100
+          ],
+          "annualMonthlyPerLineUsd": 15,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 20
+        },
+        {
+          "id": "rp-10gb",
+          "name": "10GB Plan",
+          "dataGb": 10,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 10,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            30,
+            50,
+            70,
+            90,
+            110
+          ],
+          "annualMonthlyPerLineUsd": 22,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 30
+        },
+        {
+          "id": "rp-unlimited-50",
+          "name": "Unlimited (50GB High-Speed)",
+          "dataGb": 50,
+          "isUnlimited": true,
+          "priorityData": false,
+          "hotspotGb": 20,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            40,
+            60,
+            80,
+            100,
+            120
+          ],
+          "annualMonthlyPerLineUsd": 30,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 40
+        }
+      ],
+      "pros": [
+        "Runs on your choice of AT&T, Verizon, or T-Mobile networks",
+        "Family plans add extra lines for just $20/mo each on Unlimited",
+        "Annual prepaid plans frequently drop 5GB to ~$15/mo effective"
+      ],
+      "cons": [
+        "Admin fees and telecom taxes add ~12% to advertised rates",
+        "Customer support response times lag behind US Mobile and Tello",
+        "Feature parity (eSIM, Wi-Fi Calling, visual voicemail) varies slightly across GSMA/GSMT/CDMA"
+      ]
+    },
+    {
+      "id": "att-prepaid",
+      "slug": "att-prepaid",
+      "name": "AT&T Prepaid",
+      "shortName": "AT&T Prepaid",
+      "networks": [
+        "AT&T"
+      ],
+      "primaryNetworkLabel": "AT&T 5G / 4G LTE (Direct)",
+      "tagline": "Direct AT&T prepaid featuring the famous $300/yr ($25/mo) 16GB rollover plan.",
+      "taxesIncluded": false,
+      "estimatedTaxPct": 11,
+      "promoCliffRisk": "Low",
+      "promoCliffNote": "$300 annual plan locks in $25/mo for 12 months with 16GB rollover data; monthly Unlimited tiers stay flat with autopay.",
+      "esimSupported": true,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "Mexico & Canada included on 16GB Annual and Unlimited MAX; International Travel Add-On $35 for 7 days in 15+ European countries.",
+      "seniorFriendlyScore": 4,
+      "bestFor": [
+        "$300/yr annual AT&T deal",
+        "Priority AT&T data",
+        "Multi-line prepaid discounts"
+      ],
+      "officialUrl": "https://www.att.com/prepaid/plans/",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "attp-annual-16gb",
+          "name": "12-Month 16GB ($300/yr)",
+          "dataGb": 16,
+          "isUnlimited": false,
+          "priorityData": true,
+          "hotspotGb": 10,
+          "billingCycle": "12-Month Prepay",
+          "lineMonthlyUsd": [
+            25,
+            50,
+            75,
+            100,
+            125
+          ],
+          "annualMonthlyPerLineUsd": 25,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 25
+        },
+        {
+          "id": "attp-unlimited",
+          "name": "Unlimited Monthly (Autopay)",
+          "dataGb": 50,
+          "isUnlimited": true,
+          "priorityData": false,
+          "hotspotGb": 5,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            40,
+            70,
+            100,
+            120,
+            140
+          ],
+          "annualMonthlyPerLineUsd": 40,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 40
+        },
+        {
+          "id": "attp-unlimited-max",
+          "name": "Unlimited MAX",
+          "dataGb": 50,
+          "isUnlimited": true,
+          "priorityData": true,
+          "hotspotGb": 25,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            55,
+            90,
+            120,
+            140,
+            170
+          ],
+          "annualMonthlyPerLineUsd": 55,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 55
+        }
+      ],
+      "pros": [
+        "$300/year ($25/mo) plan delivers 16GB priority AT&T data, 10GB hotspot, rollover, and MX/CA roaming",
+        "Direct carrier priority QCI 8 on 16GB Annual and Unlimited MAX",
+        "Multi-line groups save $10–$20/mo per additional monthly line"
+      ],
+      "cons": [
+        "Dated online account portal compared to US Mobile or Visible",
+        "State sales taxes and E911 fees apply unless funding with discounted refill cards",
+        "$300 annual plan is non-refundable if you leave mid-year"
+      ]
+    },
+    {
+      "id": "t-mobile-prepaid",
+      "slug": "t-mobile-prepaid",
+      "name": "T-Mobile Prepaid",
+      "shortName": "T-Mobile Prepaid",
+      "networks": [
+        "T-Mobile"
+      ],
+      "primaryNetworkLabel": "T-Mobile 5G (Priority QCI 6)",
+      "tagline": "Direct T-Mobile Connect plans starting at $15/mo with top QCI 6 network priority.",
+      "taxesIncluded": false,
+      "estimatedTaxPct": 11,
+      "promoCliffRisk": "Low",
+      "promoCliffNote": "Connect plans hold steady with an annual +500MB data bump; no teaser expiration.",
+      "esimSupported": true,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "Mexico & Canada Unlimited add-on $5/mo; outside North America requires an eSIM.",
+      "seniorFriendlyScore": 4,
+      "bestFor": [
+        "Priority T-Mobile QCI 6 on a budget",
+        "Light data ($15/mo)",
+        "Direct carrier stores"
+      ],
+      "officialUrl": "https://prepaid.t-mobile.com/prepaid-plans",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "tmp-connect-5gb",
+          "name": "Connect 5GB",
+          "dataGb": 5,
+          "isUnlimited": false,
+          "priorityData": true,
+          "hotspotGb": 5,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            15,
+            30,
+            45,
+            60,
+            75
+          ],
+          "annualMonthlyPerLineUsd": 15,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 15
+        },
+        {
+          "id": "tmp-connect-8gb",
+          "name": "Connect 8GB",
+          "dataGb": 8,
+          "isUnlimited": false,
+          "priorityData": true,
+          "hotspotGb": 8,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            25,
+            50,
+            75,
+            100,
+            125
+          ],
+          "annualMonthlyPerLineUsd": 25,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 25
+        },
+        {
+          "id": "tmp-unlimited",
+          "name": "Simply Prepaid Unlimited",
+          "dataGb": 50,
+          "isUnlimited": true,
+          "priorityData": true,
+          "hotspotGb": 10,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            50,
+            80,
+            110,
+            140,
+            170
+          ],
+          "annualMonthlyPerLineUsd": 50,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 50
+        }
+      ],
+      "pros": [
+        "Full T-Mobile QCI 6 priority data — identical to $90/mo postpaid plans",
+        "Connect 5GB at $15/mo month-to-month beats Mint's 3-month renewal without annual lock-in",
+        "Walk-in support at T-Mobile corporate retail stores"
+      ],
+      "cons": [
+        "Connect plans have a hard data cutoff (no slow 2G fallback once you hit 5GB/8GB)",
+        "Unlimited single-line ($50 + tax) is twice the cost of Metro BYOD or US Mobile",
+        "Taxes and local fees are excluded"
+      ]
+    },
+    {
+      "id": "ultra-mobile",
+      "slug": "ultra-mobile",
+      "name": "Ultra Mobile",
+      "shortName": "Ultra Mobile",
+      "networks": [
+        "T-Mobile"
+      ],
+      "primaryNetworkLabel": "T-Mobile 5G / 4G LTE",
+      "tagline": "International-calling MVNO with free unlimited talk to 90+ countries on T-Mobile.",
+      "taxesIncluded": false,
+      "estimatedTaxPct": 12,
+      "promoCliffRisk": "Medium",
+      "promoCliffNote": "Lowest rates require 12-month prepayment; single-month renewals cost $5–$9/mo more.",
+      "esimSupported": true,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "Includes free unlimited talk to 90+ international destinations plus $5–$10 UpRoam international roaming credit.",
+      "seniorFriendlyScore": 3,
+      "bestFor": [
+        "Calling family in 90+ countries",
+        "Multi-month T-Mobile prepaid",
+        "Multi-line bundles"
+      ],
+      "officialUrl": "https://www.ultramobile.com/plans/",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "ultra-4gb",
+          "name": "4GB Plan (12-Mo Rate)",
+          "dataGb": 4,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 4,
+          "billingCycle": "12-Month Prepay",
+          "lineMonthlyUsd": [
+            15,
+            30,
+            45,
+            60,
+            75
+          ],
+          "annualMonthlyPerLineUsd": 15,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 15
+        },
+        {
+          "id": "ultra-10gb",
+          "name": "10GB Plan (12-Mo Rate)",
+          "dataGb": 10,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 10,
+          "billingCycle": "12-Month Prepay",
+          "lineMonthlyUsd": [
+            22,
+            44,
+            66,
+            88,
+            110
+          ],
+          "annualMonthlyPerLineUsd": 22,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 22
+        },
+        {
+          "id": "ultra-unlimited",
+          "name": "Unlimited (40GB High-Speed)",
+          "dataGb": 40,
+          "isUnlimited": true,
+          "priorityData": false,
+          "hotspotGb": 10,
+          "billingCycle": "12-Month Prepay",
+          "lineMonthlyUsd": [
+            40,
+            75,
+            110,
+            140,
+            175
+          ],
+          "annualMonthlyPerLineUsd": 40,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 40
+        }
+      ],
+      "pros": [
+        "Free unlimited international calling to 90+ countries included on every plan",
+        "Free Mexico & Canada talk/text plus starter UpRoam international credit",
+        "Flexible 1-, 3-, 6-, and 12-month renewal options"
+      ],
+      "cons": [
+        "Unlimited tier ($40/mo annual + tax) costs more than sibling brand Mint Mobile ($30/mo)",
+        "Taxes and recovery fees add ~12%",
+        "Deprioritized T-Mobile data during network congestion"
+      ]
+    },
+    {
+      "id": "ting",
+      "slug": "ting",
+      "name": "Ting Mobile",
+      "shortName": "Ting",
+      "networks": [
+        "Verizon",
+        "T-Mobile"
+      ],
+      "primaryNetworkLabel": "Verizon or T-Mobile 5G / LTE",
+      "tagline": "Pay-per-GB Flex plan ($10/line + $5/GB shared) built for ultra-low data households.",
+      "taxesIncluded": false,
+      "estimatedTaxPct": 13,
+      "promoCliffRisk": "Low",
+      "promoCliffNote": "Flat monthly billing with no contracts or intro cliffs; extra Flex gigabytes bill automatically at $5/GB.",
+      "esimSupported": false,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "Pay-as-you-go international roaming available after 2 months of active account history.",
+      "seniorFriendlyScore": 4,
+      "bestFor": [
+        "Ultra-low Wi-Fi-only users",
+        "Pooled household gigabytes",
+        "Simple monthly bills"
+      ],
+      "officialUrl": "https://tingmobile.com/plans",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "ting-flex-2gb",
+          "name": "Flex (2GB Pooled)",
+          "dataGb": 2,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 2,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            20,
+            30,
+            40,
+            50,
+            60
+          ],
+          "annualMonthlyPerLineUsd": 20,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 20
+        },
+        {
+          "id": "ting-set-5",
+          "name": "Set 5 (5GB)",
+          "dataGb": 5,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 5,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            25,
+            50,
+            75,
+            100,
+            125
+          ],
+          "annualMonthlyPerLineUsd": 25,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 25
+        },
+        {
+          "id": "ting-unlimited",
+          "name": "Unlimited (22GB High-Speed)",
+          "dataGb": 22,
+          "isUnlimited": true,
+          "priorityData": false,
+          "hotspotGb": 12,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            45,
+            90,
+            135,
+            180,
+            225
+          ],
+          "annualMonthlyPerLineUsd": 45,
+          "introMonths": 0,
+          "introMonthlyPerLineUsd": 45
+        }
+      ],
+      "pros": [
+        "Flex plan pools $5/GB across all family lines — great for Wi-Fi-heavy households",
+        "Full data bucket usable as mobile hotspot on Flex and Set plans",
+        "Transparent monthly billing with zero annual lock-in"
+      ],
+      "cons": [
+        "Set 5 ($25 + tax) and Unlimited ($45 + tax for 22GB) are overpriced vs. US Mobile and Tello",
+        "No eSIM self-activation on many devices (physical SIM still common)",
+        "Taxes and regulatory fees add ~13%"
+      ]
+    },
+    {
+      "id": "twigby",
+      "slug": "twigby",
+      "name": "Twigby Mobile",
+      "shortName": "Twigby",
+      "networks": [
+        "Verizon"
+      ],
+      "primaryNetworkLabel": "Verizon 5G / 4G LTE",
+      "tagline": "Low-cost Verizon MVNO with 3-month intro discounts and free overage protection.",
+      "taxesIncluded": false,
+      "estimatedTaxPct": 12,
+      "promoCliffRisk": "Medium",
+      "promoCliffNote": "First 3 months are discounted $5–$10/mo off standard monthly pricing; month 4 reverts to regular rate.",
+      "esimSupported": true,
+      "wifiCalling": true,
+      "intlRoamingIncludedNote": "Free international calling to 80+ countries from the US; does not offer native international data roaming abroad.",
+      "seniorFriendlyScore": 4,
+      "bestFor": [
+        "Budget Verizon coverage",
+        "Light data users (<10GB)",
+        "Overage protection"
+      ],
+      "officialUrl": "https://www.twigby.com/page/howitworks",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "twigby-2gb",
+          "name": "2GB Plan",
+          "dataGb": 2,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 2,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            15,
+            30,
+            45,
+            60,
+            75
+          ],
+          "annualMonthlyPerLineUsd": 15,
+          "introMonths": 3,
+          "introMonthlyPerLineUsd": 10
+        },
+        {
+          "id": "twigby-5gb",
+          "name": "5GB Plan",
+          "dataGb": 5,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 5,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            20,
+            40,
+            60,
+            80,
+            100
+          ],
+          "annualMonthlyPerLineUsd": 20,
+          "introMonths": 3,
+          "introMonthlyPerLineUsd": 15
+        },
+        {
+          "id": "twigby-10gb",
+          "name": "10GB Plan",
+          "dataGb": 10,
+          "isUnlimited": false,
+          "priorityData": false,
+          "hotspotGb": 10,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            25,
+            50,
+            75,
+            100,
+            125
+          ],
+          "annualMonthlyPerLineUsd": 25,
+          "introMonths": 3,
+          "introMonthlyPerLineUsd": 20
+        },
+        {
+          "id": "twigby-unlimited",
+          "name": "Unlimited (20GB High-Speed)",
+          "dataGb": 20,
+          "isUnlimited": true,
+          "priorityData": false,
+          "hotspotGb": 20,
+          "billingCycle": "Monthly",
+          "lineMonthlyUsd": [
+            35,
+            70,
+            105,
+            140,
+            175
+          ],
+          "annualMonthlyPerLineUsd": 35,
+          "introMonths": 3,
+          "introMonthlyPerLineUsd": 25
+        }
+      ],
+      "pros": [
+        "Reliable Verizon coverage starting at $10/mo intro ($15/mo standard) for 2GB",
+        "Free international calling to 80+ countries plus Wi-Fi Calling & hotspot included",
+        "Built-in Overage Protection stops surprise per-GB overage bills"
+      ],
+      "cons": [
+        "Unlimited tier caps high-speed data at 20GB — less than Visible ($25) or US Mobile ($25)",
+        "Taxes and local fees add ~12%",
+        "3-month promotional price increases $5–$10/mo starting month 4"
+      ]
+    }
+  ],
+  "broadband": [
+    {
+      "id": "xfinity",
+      "slug": "xfinity",
+      "name": "Xfinity Internet",
+      "shortName": "Xfinity",
+      "technology": "Cable (DOCSIS 3.1)",
+      "availabilityNote": "Widest US cable footprint (~64M households across 40 states).",
+      "promoCliffRisk": "High",
+      "promoCliffNote": "12- to 24-month teaser rates jump $30–$47/mo when promotions expire. Most regions outside the Northeast impose a 1.2TB monthly data cap unless you pay +$30/mo for xFi Complete.",
+      "routerRentalMonthlyUsd": 15,
+      "byoRouterAllowed": true,
+      "dataCapGb": 1229,
+      "unlimitedAddOnMonthlyUsd": 30,
+      "contractNote": "No-term options exist, but steepest intro rates often require 1-year agreement + autopay.",
+      "officialUrl": "https://www.xfinity.com/learn/internet-service",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "xfinity-300",
+          "name": "Connect More 300 Mbps",
+          "downloadMbps": 300,
+          "uploadMbps": 20,
+          "introMonthlyUsd": 35,
+          "introMonths": 12,
+          "standardMonthlyUsd": 68,
+          "equipmentIncluded": false
+        },
+        {
+          "id": "xfinity-500",
+          "name": "Fast 500 Mbps",
+          "downloadMbps": 500,
+          "uploadMbps": 20,
+          "introMonthlyUsd": 50,
+          "introMonths": 12,
+          "standardMonthlyUsd": 88,
+          "equipmentIncluded": false
+        },
+        {
+          "id": "xfinity-1000",
+          "name": "Gigabit 1000 Mbps",
+          "downloadMbps": 1000,
+          "uploadMbps": 35,
+          "introMonthlyUsd": 65,
+          "introMonths": 12,
+          "standardMonthlyUsd": 112,
+          "equipmentIncluded": false
+        }
+      ],
+      "pros": [
+        "Aggressive Year-1 teaser rates starting at $35/mo for 300 Mbps",
+        "Broad availability in suburbs where fiber has not yet been built",
+        "BYO DOCSIS 3.1 modem eliminates the $15/mo gateway rental fee"
+      ],
+      "cons": [
+        "Steep Year-2 price cliff (+$33 to +$47/mo)",
+        "1.2TB data cap in Western/Central/Southern states ($10 per 50GB overage or +$30/mo unlimited)",
+        "Asymmetric upload speeds (20–35 Mbps vs. 300–1000 Mbps on fiber)"
+      ]
+    },
+    {
+      "id": "att-fiber",
+      "slug": "att-fiber",
+      "name": "AT&T Fiber",
+      "shortName": "AT&T Fiber",
+      "technology": "Fiber (FTTH)",
+      "availabilityNote": "28M+ locations across 21 states; expanding rapidly.",
+      "promoCliffRisk": "None",
+      "promoCliffNote": "Straightforward flat pricing with no 12-month promo cliff, $0 Wi-Fi 6 gateway fee, and unlimited data.",
+      "routerRentalMonthlyUsd": 0,
+      "byoRouterAllowed": true,
+      "dataCapGb": null,
+      "unlimitedAddOnMonthlyUsd": 0,
+      "contractNote": "No annual contract; $5–$10/mo discount requires bank-account autopay.",
+      "officialUrl": "https://www.att.com/internet/fiber/",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "attf-300",
+          "name": "Internet 300",
+          "downloadMbps": 300,
+          "uploadMbps": 300,
+          "introMonthlyUsd": 55,
+          "introMonths": 12,
+          "standardMonthlyUsd": 55,
+          "equipmentIncluded": true
+        },
+        {
+          "id": "attf-500",
+          "name": "Internet 500",
+          "downloadMbps": 500,
+          "uploadMbps": 500,
+          "introMonthlyUsd": 65,
+          "introMonths": 12,
+          "standardMonthlyUsd": 65,
+          "equipmentIncluded": true
+        },
+        {
+          "id": "attf-1000",
+          "name": "Internet 1000 (1 Gig)",
+          "downloadMbps": 1000,
+          "uploadMbps": 1000,
+          "introMonthlyUsd": 80,
+          "introMonths": 12,
+          "standardMonthlyUsd": 80,
+          "equipmentIncluded": true
+        }
+      ],
+      "pros": [
+        "Symmetric upload & download speeds (300/300 to 1000/1000 Mbps) ideal for remote work",
+        "Zero equipment rental fees, zero data caps, and no Year-2 promo cliff",
+        "Lowest 24-month effective cost among wired gigabit providers"
+      ],
+      "cons": [
+        "Limited to addresses with fiber-to-the-home infrastructure (~21 states)",
+        "Full $10/mo autopay discount requires bank debit rather than credit card",
+        "AT&T's included BGW320 gateway must remain in IP Passthrough mode if using your own router"
+      ]
+    },
+    {
+      "id": "t-mobile-home-internet",
+      "slug": "t-mobile-home-internet",
+      "name": "T-Mobile 5G Home Internet",
+      "shortName": "T-Mobile 5G Home",
+      "technology": "5G Fixed Wireless (FWA)",
+      "availabilityNote": "60M+ US households nationwide; 15-day test drive included.",
+      "promoCliffRisk": "None",
+      "promoCliffNote": "Taxes, fees, and 5G Wi-Fi gateway included in the flat monthly rate. Bundles drop $15/mo with a T-Mobile voice line.",
+      "routerRentalMonthlyUsd": 0,
+      "byoRouterAllowed": false,
+      "dataCapGb": null,
+      "unlimitedAddOnMonthlyUsd": 0,
+      "contractNote": "No annual contract, no installation fee, 5-year Price Guarantee.",
+      "officialUrl": "https://www.t-mobile.com/home-internet",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "tmhi-rely",
+          "name": "Rely Home Internet",
+          "downloadMbps": 245,
+          "uploadMbps": 25,
+          "introMonthlyUsd": 50,
+          "introMonths": 12,
+          "standardMonthlyUsd": 50,
+          "equipmentIncluded": true
+        },
+        {
+          "id": "tmhi-amplified",
+          "name": "Amplified Home Internet",
+          "downloadMbps": 315,
+          "uploadMbps": 35,
+          "introMonthlyUsd": 60,
+          "introMonths": 12,
+          "standardMonthlyUsd": 60,
+          "equipmentIncluded": true
+        },
+        {
+          "id": "tmhi-all-in",
+          "name": "All-In Home Internet (Mesh + Perks)",
+          "downloadMbps": 315,
+          "uploadMbps": 35,
+          "introMonthlyUsd": 70,
+          "introMonths": 12,
+          "standardMonthlyUsd": 70,
+          "equipmentIncluded": true
+        }
+      ],
+      "pros": [
+        "$50/mo flat ($35/mo with T-Mobile wireless) — taxes, fees, and gateway all included",
+        "Unlimited data with zero cable-style promo cliffs or installation truck rolls",
+        "Strong alternative in rural and cable-monopoly zip codes"
+      ],
+      "cons": [
+        "Speeds and latency fluctuate during peak evening tower congestion",
+        "Less predictable ping (25–55ms) for competitive online gaming than wired fiber",
+        "Must use T-Mobile's provided 5G gateway (limited bridge/port-forwarding controls)"
+      ]
+    },
+    {
+      "id": "verizon-fios",
+      "slug": "verizon-fios",
+      "name": "Verizon Fios",
+      "shortName": "Verizon Fios",
+      "technology": "Fiber (FTTH)",
+      "availabilityNote": "18M+ homes in Northeast & Mid-Atlantic (NY, NJ, PA, VA, MD, MA, DC, RI, DE).",
+      "promoCliffRisk": "None",
+      "promoCliffNote": "Multi-year price guarantee (2–4 years depending on tier), $0 Wi-Fi router rental, and unlimited data.",
+      "routerRentalMonthlyUsd": 0,
+      "byoRouterAllowed": true,
+      "dataCapGb": null,
+      "unlimitedAddOnMonthlyUsd": 0,
+      "contractNote": "No annual contract; $10/mo autopay discount factored in.",
+      "officialUrl": "https://www.verizon.com/home/internet/fios-fastest-internet/",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "fios-300",
+          "name": "Fios 300 Mbps",
+          "downloadMbps": 300,
+          "uploadMbps": 300,
+          "introMonthlyUsd": 49.99,
+          "introMonths": 12,
+          "standardMonthlyUsd": 49.99,
+          "equipmentIncluded": true
+        },
+        {
+          "id": "fios-500",
+          "name": "Fios 500 Mbps",
+          "downloadMbps": 500,
+          "uploadMbps": 500,
+          "introMonthlyUsd": 69.99,
+          "introMonths": 12,
+          "standardMonthlyUsd": 69.99,
+          "equipmentIncluded": true
+        },
+        {
+          "id": "fios-1gig",
+          "name": "Fios 1 Gig",
+          "downloadMbps": 940,
+          "uploadMbps": 880,
+          "introMonthlyUsd": 89.99,
+          "introMonths": 12,
+          "standardMonthlyUsd": 89.99,
+          "equipmentIncluded": true
+        }
+      ],
+      "pros": [
+        "$49.99/mo flat for symmetric 300/300 Mbps fiber with router included and zero data caps",
+        "Industry-leading uptime and low latency (<10ms) for remote work and gaming",
+        "Multi-year price guarantee eliminates annual retention calls"
+      ],
+      "cons": [
+        "Only available in 9 Northeast / Mid-Atlantic states + DC",
+        "1 Gig tier ($89.99) is $10/mo pricier than AT&T Fiber unless bundled with Verizon mobile",
+        "Autopay discount requires bank debit or Verizon Visa"
+      ]
+    },
+    {
+      "id": "verizon-5g-home",
+      "slug": "verizon-5g-home",
+      "name": "Verizon 5G Home Internet",
+      "shortName": "Verizon 5G Home",
+      "technology": "5G Fixed Wireless (FWA)",
+      "availabilityNote": "50M+ US households in Verizon 5G Ultra Wideband markets.",
+      "promoCliffRisk": "None",
+      "promoCliffNote": "Flat monthly rate with 3- to 5-year price guarantee, $0 router fee, and unlimited data. Drops to $35–$45/mo with Verizon mobile.",
+      "routerRentalMonthlyUsd": 0,
+      "byoRouterAllowed": false,
+      "dataCapGb": null,
+      "unlimitedAddOnMonthlyUsd": 0,
+      "contractNote": "No annual contract; 30-day satisfaction guarantee.",
+      "officialUrl": "https://www.verizon.com/home/internet/5g/",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "v5g-home",
+          "name": "5G Home (Up to 100 Mbps)",
+          "downloadMbps": 100,
+          "uploadMbps": 15,
+          "introMonthlyUsd": 50,
+          "introMonths": 12,
+          "standardMonthlyUsd": 50,
+          "equipmentIncluded": true
+        },
+        {
+          "id": "v5g-home-plus",
+          "name": "5G Home Plus (Up to 300 Mbps)",
+          "downloadMbps": 300,
+          "uploadMbps": 25,
+          "introMonthlyUsd": 70,
+          "introMonths": 12,
+          "standardMonthlyUsd": 70,
+          "equipmentIncluded": true
+        }
+      ],
+      "pros": [
+        "Zero equipment fees, zero data caps, and 3- to 5-year price lock",
+        "Drops to $35/mo (Home) or $45/mo (Home Plus) if paired with Verizon postpaid wireless",
+        "10-minute plug-and-play self-install without technician visits"
+      ],
+      "cons": [
+        "Base 5G Home tier caps download speed at 100 Mbps (slower than T-Mobile Rely)",
+        "Standalone 5G Home Plus ($70/mo) costs more than AT&T Fiber or Verizon Fios 500 Mbps",
+        "Strict address capacity limits — unavailable in saturated tower sectors"
+      ]
+    },
+    {
+      "id": "spectrum",
+      "slug": "spectrum",
+      "name": "Spectrum Internet",
+      "shortName": "Spectrum",
+      "technology": "Cable (DOCSIS 3.1)",
+      "availabilityNote": "57M+ households across 41 states.",
+      "promoCliffRisk": "High",
+      "promoCliffNote": "Year-1 intro rates jump +$35/mo after month 12. Modem is free, but Spectrum's Wi-Fi router adds $10/mo unless you bring your own.",
+      "routerRentalMonthlyUsd": 10,
+      "byoRouterAllowed": true,
+      "dataCapGb": null,
+      "unlimitedAddOnMonthlyUsd": 0,
+      "contractNote": "No contracts and no data caps on any plan.",
+      "officialUrl": "https://www.spectrum.com/internet",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "spectrum-500",
+          "name": "Internet Premier (500 Mbps)",
+          "downloadMbps": 500,
+          "uploadMbps": 20,
+          "introMonthlyUsd": 50,
+          "introMonths": 12,
+          "standardMonthlyUsd": 85,
+          "equipmentIncluded": false
+        },
+        {
+          "id": "spectrum-1000",
+          "name": "Internet Gig (1000 Mbps)",
+          "downloadMbps": 1000,
+          "uploadMbps": 35,
+          "introMonthlyUsd": 70,
+          "introMonths": 12,
+          "standardMonthlyUsd": 105,
+          "equipmentIncluded": false
+        }
+      ],
+      "pros": [
+        "Unlimited data on every plan (unlike Xfinity's 1.2TB cap)",
+        "Free DOCSIS 3.1 modem included — save $10/mo by plugging in your own Wi-Fi router",
+        "No annual contracts or early termination fees"
+      ],
+      "cons": [
+        "Sharp +$35/mo Year-2 rate jump after promotional period ends",
+        "$10/mo Wi-Fi router rental fee adds $240 over 24 months if you don't BYO",
+        "Low 20–35 Mbps upload speeds outside high-split upgrade markets"
+      ]
+    },
+    {
+      "id": "starlink",
+      "slug": "starlink",
+      "name": "Starlink Residential",
+      "shortName": "Starlink",
+      "technology": "Low-Earth Orbit Satellite (LEO)",
+      "availabilityNote": "Nationwide US coverage including rural, mountain, and off-grid addresses with a clear sky view.",
+      "promoCliffRisk": "None",
+      "promoCliffNote": "Flat monthly rate ($80/mo Residential Lite or $120/mo Standard) with zero contracts and zero Year-2 promo cliff, but requires a $349 Standard hardware kit upfront.",
+      "routerRentalMonthlyUsd": 0,
+      "oneTimeHardwareUsd": 349,
+      "byoRouterAllowed": true,
+      "dataCapGb": null,
+      "unlimitedAddOnMonthlyUsd": 0,
+      "contractNote": "No annual contract; 30-day hardware return window.",
+      "officialUrl": "https://www.starlink.com/residential",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "starlink-lite",
+          "name": "Residential Lite (Eligible Areas)",
+          "downloadMbps": 100,
+          "uploadMbps": 15,
+          "introMonthlyUsd": 80,
+          "introMonths": 12,
+          "standardMonthlyUsd": 80,
+          "equipmentIncluded": true
+        },
+        {
+          "id": "starlink-residential",
+          "name": "Residential Standard",
+          "downloadMbps": 200,
+          "uploadMbps": 25,
+          "introMonthlyUsd": 120,
+          "introMonths": 12,
+          "standardMonthlyUsd": 120,
+          "equipmentIncluded": true
+        }
+      ],
+      "pros": [
+        "Delivers 100–220 Mbps unlimited internet in rural ZIP codes where fiber, cable, and 5G FWA do not reach",
+        "Flat monthly billing ($80 Lite / $120 Standard) with no Year-2 promo cliff and no data caps",
+        "Low-Earth Orbit latency (25–45ms) handles Zoom calls and streaming far better than legacy GEO satellite"
+      ],
+      "cons": [
+        "$349 one-time Standard Kit hardware cost (+ shipping/tax) adds ~$14.54/mo amortized over 24 months",
+        "Residential Standard ($120/mo) costs over 2x T-Mobile 5G Home ($50/mo) or AT&T Fiber ($55/mo)",
+        "Requires unobstructed northern sky view; heavy storms or dense tree cover degrade signal"
+      ]
+    },
+    {
+      "id": "google-fiber",
+      "slug": "google-fiber",
+      "name": "Google Fiber (GFiber)",
+      "shortName": "GFiber",
+      "technology": "Fiber (FTTH)",
+      "availabilityNote": "Select US metros across 16+ states (Austin, Atlanta, Kansas City, Salt Lake City, Nashville, Triangle, Mesa, Des Moines, etc.).",
+      "promoCliffRisk": "None",
+      "promoCliffNote": "True flat-rate pricing ($70 for 1 Gig, $100 for 3 Gig, $150 for 8 Gig) with zero Year-2 promo cliffs, zero data caps, and Wi-Fi 6/6E router included.",
+      "routerRentalMonthlyUsd": 0,
+      "byoRouterAllowed": true,
+      "dataCapGb": null,
+      "unlimitedAddOnMonthlyUsd": 0,
+      "contractNote": "No annual contract, no installation fee, no equipment rental fee.",
+      "officialUrl": "https://fiber.google.com/",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "gfiber-1gig",
+          "name": "1 Gig",
+          "downloadMbps": 1000,
+          "uploadMbps": 1000,
+          "introMonthlyUsd": 70,
+          "introMonths": 12,
+          "standardMonthlyUsd": 70,
+          "equipmentIncluded": true
+        },
+        {
+          "id": "gfiber-3gig",
+          "name": "3 Gig",
+          "downloadMbps": 3000,
+          "uploadMbps": 3000,
+          "introMonthlyUsd": 100,
+          "introMonths": 12,
+          "standardMonthlyUsd": 100,
+          "equipmentIncluded": true
+        },
+        {
+          "id": "gfiber-8gig",
+          "name": "8 Gig",
+          "downloadMbps": 8000,
+          "uploadMbps": 8000,
+          "introMonthlyUsd": 150,
+          "introMonths": 12,
+          "standardMonthlyUsd": 150,
+          "equipmentIncluded": true
+        }
+      ],
+      "pros": [
+        "$70/mo flat for symmetric 1000/1000 Mbps fiber undercuts AT&T Fiber 1 Gig ($80) and Verizon Fios 1 Gig ($89.99)",
+        "Zero Year-2 promo cliffs, zero data caps, and included Wi-Fi router + mesh extenders",
+        "Simple transparent billing with automatic outage credits and multi-gig 3 Gig / 8 Gig headroom"
+      ],
+      "cons": [
+        "Limited geographic availability compared to AT&T Fiber, Xfinity, or Spectrum",
+        "No lower-cost $50–$55 300 Mbps entry tier for budget households",
+        "3 Gig and 8 Gig require multi-gigabit Ethernet/Wi-Fi 6E/7 home hardware to utilize full speed"
+      ]
+    },
+    {
+      "id": "frontier-fiber",
+      "slug": "frontier-fiber",
+      "name": "Frontier Fiber",
+      "shortName": "Frontier Fiber",
+      "technology": "Fiber (FTTH)",
+      "availabilityNote": "7M+ fiber locations across 25 states (CA, TX, FL, CT, OH, IN, IL, NY, WV, etc.).",
+      "promoCliffRisk": "Low",
+      "promoCliffNote": "Symmetric fiber with eero Wi-Fi router included and unlimited data; intro rates step up by ~$10/mo after Month 12 (far milder than Xfinity/Spectrum's +$35 cable cliffs).",
+      "routerRentalMonthlyUsd": 0,
+      "byoRouterAllowed": true,
+      "dataCapGb": null,
+      "unlimitedAddOnMonthlyUsd": 0,
+      "contractNote": "No annual contract; $10/mo autopay discount reflected in published rates.",
+      "officialUrl": "https://frontier.com/shop/internet/fiber-internet",
+      "verifiedAt": "2026-12-16",
+      "tiers": [
+        {
+          "id": "frontier-500",
+          "name": "Fiber 500",
+          "downloadMbps": 500,
+          "uploadMbps": 500,
+          "introMonthlyUsd": 44.99,
+          "introMonths": 12,
+          "standardMonthlyUsd": 54.99,
+          "equipmentIncluded": true
+        },
+        {
+          "id": "frontier-1gig",
+          "name": "Fiber 1 Gig",
+          "downloadMbps": 1000,
+          "uploadMbps": 1000,
+          "introMonthlyUsd": 64.99,
+          "introMonths": 12,
+          "standardMonthlyUsd": 74.99,
+          "equipmentIncluded": true
+        },
+        {
+          "id": "frontier-2gig",
+          "name": "Fiber 2 Gig",
+          "downloadMbps": 2000,
+          "uploadMbps": 2000,
+          "introMonthlyUsd": 99.99,
+          "introMonths": 12,
+          "standardMonthlyUsd": 109.99,
+          "equipmentIncluded": true
+        },
+        {
+          "id": "frontier-5gig",
+          "name": "Fiber 5 Gig",
+          "downloadMbps": 5000,
+          "uploadMbps": 5000,
+          "introMonthlyUsd": 129.99,
+          "introMonths": 12,
+          "standardMonthlyUsd": 139.99,
+          "equipmentIncluded": true
+        }
+      ],
+      "pros": [
+        "Aggressive 24-month fiber value: Fiber 500 averages $49.99/mo and 1 Gig averages $69.99/mo",
+        "Includes Amazon eero Wi-Fi 6/6E/7 router at $0/mo rental and truly unlimited data",
+        "Symmetric 500 Mbps up to 5 Gig upload & download speeds with no cable data caps"
+      ],
+      "cons": [
+        "Month-13 standard rate increases +$10/mo after the 12-month promo period expires",
+        "Must return included eero router upon cancellation to avoid unreturned equipment fees",
+        "Legacy Frontier DSL addresses do not qualify — verify Fiber-to-the-Home at your street address"
+      ]
+    }
+  ]
+}
