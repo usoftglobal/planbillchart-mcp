@@ -1,7 +1,7 @@
 {
   "name": "planbillchart-mcp",
-  "version": "1.0.0",
-  "description": "Open-source CLI & MCP server for PlanBillChart — US MVNO wireless plans (Mint Mobile, Visible, US Mobile, Tello + 11 more) 12-month true out-of-pocket bill with taxes & multi-line discounts, plus 24-month fiber/cable broadband TCO comparison.",
+  "version": "1.0.1",
+  "description": "Open-source CLI & MCP server for PlanBillChart \u2014 US MVNO wireless plans (Mint Mobile, Visible, US Mobile, Tello + 11 more) 12-month true out-of-pocket bill with taxes & multi-line discounts, plus 24-month fiber/cable broadband TCO comparison.",
   "license": "MIT",
   "type": "module",
   "main": "./src/engine.js",
@@ -56,5 +56,6 @@
     "test": "node --test",
     "start": "node ./bin/cli.js mcp",
     "cli": "node ./bin/cli.js"
-  }
+  },
+  "mcpName": "io.github.usoftglobal/planbillchart-mcp"
 }

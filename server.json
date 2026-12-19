@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "io.github.usoftglobal/planbillchart-mcp",
-  "description": "US MVNO wireless (Mint, Visible, US Mobile, Tello + 11 more) 12-month true bill with taxes & multi-line discounts and 24-month fiber/cable broadband TCO comparison.",
-  "version": "1.0.0",
+  "description": "Compare true-cost US mobile MVNO plans, broadband promo cliffs, and global eSIM $/GB rates.",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/usoftglobal/planbillchart-mcp",
     "source": "github"
@@ -12,7 +12,7 @@
     {
       "registryType": "npm",
       "identifier": "planbillchart-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "transport": {
         "type": "stdio"
       }
