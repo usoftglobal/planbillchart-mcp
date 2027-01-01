@@ -3,6 +3,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-success.svg)](./package.json)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-usoftglobal-planbillchart-mcp-2ec4bab4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-usoftglobal-planbillchart-mcp-2ec4bab4)
+
 
 Open-source CLI and Model Context Protocol (MCP) server for **[PlanBillChart](https://planbillchart.com/)** — deterministic US MVNO wireless **12-month true out-of-pocket bill comparison** across **15 carriers** (US Mobile, Visible, Mint Mobile, Tello, Boost, Google Fi, Cricket, Metro, Red Pocket, Consumer Cellular, and more) with estimated taxes/fees and multi-line discounts (1–5 lines), plus **24-month fiber/cable/5G broadband TCO** across **9 US ISPs**.
 
